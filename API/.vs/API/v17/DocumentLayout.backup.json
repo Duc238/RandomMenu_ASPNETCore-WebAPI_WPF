@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20324785-C921-46DE-B5A8-94FA24EF1434}|..\\Font-End\\Font-End.csproj|e:\\l\u1EADp tr\u00ECnh\\asp.net core\\randommenu\\font-end\\viewmodel\\randommenuviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20324785-C921-46DE-B5A8-94FA24EF1434}|..\\Font-End\\Font-End.csproj|e:\\l\u1EADp tr\u00ECnh\\asp.net core\\randommenu\\font-end\\viewmodel\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20324785-C921-46DE-B5A8-94FA24EF1434}|..\\Font-End\\Font-End.csproj|e:\\l\u1EADp tr\u00ECnh\\asp.net core\\randommenu\\font-end\\viewmodel\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20324785-C921-46DE-B5A8-94FA24EF1434}|..\\Font-End\\Font-End.csproj|e:\\l\u1EADp tr\u00ECnh\\asp.net core\\randommenu\\font-end\\model\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|e:\\l\u1EADp tr\u00ECnh\\asp.net core\\randommenu\\api\\api\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|solutionrelative:api\\controllers\\menucontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|e:\\l\u1EADp tr\u00ECnh\\asp.net core\\randommenu\\api\\api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|solutionrelative:api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|e:\\l\u1EADp tr\u00ECnh\\asp.net core\\randommenu\\api\\api\\repositories\\menurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|solutionrelative:api\\repositories\\menurepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|e:\\l\u1EADp tr\u00ECnh\\asp.net core\\randommenu\\api\\api\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|solutionrelative:api\\models\\menuitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20324785-C921-46DE-B5A8-94FA24EF1434}|..\\Font-End\\Font-End.csproj|e:\\l\u1EADp tr\u00ECnh\\asp.net core\\randommenu\\font-end\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|e:\\l\u1EADp tr\u00ECnh\\asp.net core\\randommenu\\api\\api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|solutionrelative:api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|e:\\l\u1EADp tr\u00ECnh\\asp.net core\\randommenu\\api\\api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|solutionrelative:api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20324785-C921-46DE-B5A8-94FA24EF1434}|..\\Font-End\\Font-End.csproj|e:\\l\u1EADp tr\u00ECnh\\asp.net core\\randommenu\\font-end\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|e:\\l\u1EADp tr\u00ECnh\\asp.net core\\randommenu\\api\\api\\api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|solutionrelative:api\\api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|e:\\l\u1EADp tr\u00ECnh\\asp.net core\\randommenu\\api\\api\\models\\randommenudbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CFFECD15-9803-47A0-A6C0-4ACA3FC814B3}|API\\API.csproj|solutionrelative:api\\models\\randommenudbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\Font-End\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "..\\Font-End\\MainWindow.xaml",
+              "ToolTip": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\Font-End\\MainWindow.xaml",
+              "RelativeToolTip": "..\\Font-End\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-27T13:24:39.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RandomMenuViewModel.cs",
+              "DocumentMoniker": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\Font-End\\ViewModel\\RandomMenuViewModel.cs",
+              "RelativeDocumentMoniker": "..\\Font-End\\ViewModel\\RandomMenuViewModel.cs",
+              "ToolTip": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\Font-End\\ViewModel\\RandomMenuViewModel.cs",
+              "RelativeToolTip": "..\\Font-End\\ViewModel\\RandomMenuViewModel.cs",
+              "ViewState": "AgIAAAUAAAAAAADKmYslwBMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:33:12.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MenuController.cs",
+              "DocumentMoniker": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\Controllers\\MenuController.cs",
+              "RelativeDocumentMoniker": "API\\Controllers\\MenuController.cs",
+              "ToolTip": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\Controllers\\MenuController.cs",
+              "RelativeToolTip": "API\\Controllers\\MenuController.cs",
+              "ViewState": "AgIAAAQAAAAAAIBbUTgwwBEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:20:19.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MenuItem.cs",
+              "DocumentMoniker": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\Models\\MenuItem.cs",
+              "RelativeDocumentMoniker": "API\\Models\\MenuItem.cs",
+              "ToolTip": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\Models\\MenuItem.cs",
+              "RelativeToolTip": "API\\Models\\MenuItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T13:10:59.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MenuItem.cs",
+              "DocumentMoniker": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\Font-End\\Model\\MenuItem.cs",
+              "RelativeDocumentMoniker": "..\\Font-End\\Model\\MenuItem.cs",
+              "ToolTip": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\Font-End\\Model\\MenuItem.cs",
+              "RelativeToolTip": "..\\Font-End\\Model\\MenuItem.cs",
+              "ViewState": "AgIAAAgAAAAAAABMuFAxwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:27:28.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "API\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-27T14:06:23.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\Font-End\\ViewModel\\ApiService.cs",
+              "RelativeDocumentMoniker": "..\\Font-End\\ViewModel\\ApiService.cs",
+              "ToolTip": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\Font-End\\ViewModel\\ApiService.cs",
+              "RelativeToolTip": "..\\Font-End\\ViewModel\\ApiService.cs",
+              "ViewState": "AgIAAA0AAAAAAACE3vcwwBMAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:31:06.478Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\Font-End\\ViewModel\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "..\\Font-End\\ViewModel\\BaseViewModel.cs",
+              "ToolTip": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\Font-End\\ViewModel\\BaseViewModel.cs",
+              "RelativeToolTip": "..\\Font-End\\ViewModel\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:28:49.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MenuRepository.cs",
+              "DocumentMoniker": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\Repositories\\MenuRepository.cs",
+              "RelativeDocumentMoniker": "API\\Repositories\\MenuRepository.cs",
+              "ToolTip": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\Repositories\\MenuRepository.cs",
+              "RelativeToolTip": "API\\Repositories\\MenuRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:18:32.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\Font-End\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "..\\Font-End\\MainWindow.xaml.cs",
+              "ToolTip": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\Font-End\\MainWindow.xaml.cs",
+              "RelativeToolTip": "..\\Font-End\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:24:38.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\Program.cs",
+              "RelativeDocumentMoniker": "API\\Program.cs",
+              "ToolTip": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\Program.cs",
+              "RelativeToolTip": "API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAACVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:14:28.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\appsettings.json",
+              "RelativeDocumentMoniker": "API\\appsettings.json",
+              "ToolTip": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\appsettings.json",
+              "RelativeToolTip": "API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-27T13:13:51.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "API.http",
+              "DocumentMoniker": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\API.http",
+              "RelativeDocumentMoniker": "API\\API.http",
+              "ToolTip": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\API.http",
+              "RelativeToolTip": "API\\API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-27T13:31:54.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RandomMenuDbContext.cs",
+              "DocumentMoniker": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\Models\\RandomMenuDbContext.cs",
+              "RelativeDocumentMoniker": "API\\Models\\RandomMenuDbContext.cs",
+              "ToolTip": "E:\\L\u1EADp tr\u00ECnh\\ASP.NET Core\\RandomMenu\\API\\API\\Models\\RandomMenuDbContext.cs",
+              "RelativeToolTip": "API\\Models\\RandomMenuDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T13:17:04.333Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
